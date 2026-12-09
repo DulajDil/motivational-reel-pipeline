@@ -13,7 +13,7 @@ import type { ComputeStack } from './compute-stack.js';
 import type { FoundationStack } from './foundation-stack.js';
 import type { WorkflowStack } from './workflow-stack.js';
 
-const NAMESPACE = 'MotivationalReelPipeline';
+const NAMESPACE = 'ReelAutopilot';
 
 export interface ObservabilityStackProps extends StackProps {
   settings: DeploySettings;

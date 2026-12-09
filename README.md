@@ -1,8 +1,8 @@
-# Motivational Reel Pipeline
+# Reel Autopilot
 
 A serverless AWS pipeline that creates short motivational videos and posts them to Instagram and Facebook automatically. It writes the quote, draws the illustration, renders the video, waits for a good posting time, then publishes.
 
-[![CI](https://github.com/DulajDil/motivational-reel-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/DulajDil/motivational-reel-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/DulajDil/reel-autopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/DulajDil/reel-autopilot/actions/workflows/ci.yml)
 
 > **Status:** works end to end locally, with 133 passing tests. Not deployed yet, and posting to Meta hasn't been tried with a live account.
 
@@ -47,8 +47,8 @@ More detail: [architecture](docs/architecture.md) · [design decisions](docs/dec
 No AWS account or API keys needed. Requires Node.js 20+.
 
 ```bash
-git clone https://github.com/DulajDil/motivational-reel-pipeline.git
-cd motivational-reel-pipeline
+git clone https://github.com/DulajDil/reel-autopilot.git
+cd reel-autopilot
 npm install
 npm run fonts:fetch     # download the handwriting font
 

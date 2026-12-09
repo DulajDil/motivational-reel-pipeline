@@ -25,7 +25,7 @@ than proceeding blind.
 ## Monitoring
 
 Dashboard: `mrp-<env>-pipeline` in CloudWatch. Namespace:
-`MotivationalReelPipeline`, dimensioned by `Environment` and, where relevant,
+`ReelAutopilot`, dimensioned by `Environment` and, where relevant,
 `Platform`.
 
 Funnel metrics — `JobsCreated` → `QuotesGenerated` → `ImagesGenerated` →

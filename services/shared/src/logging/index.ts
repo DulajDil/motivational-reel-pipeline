@@ -70,7 +70,7 @@ export const createLogger = (service: string, level?: LogLevel): Logger =>
   new JsonLogger(service, level ?? (process.env.LOG_LEVEL as LogLevel | undefined) ?? 'INFO');
 
 /** Metric names are a contract with the CloudWatch dashboard and alarms. */
-export const METRIC_NAMESPACE = 'MotivationalReelPipeline';
+export const METRIC_NAMESPACE = 'ReelAutopilot';
 
 export const Metrics = {
   jobsCreated: 'JobsCreated',

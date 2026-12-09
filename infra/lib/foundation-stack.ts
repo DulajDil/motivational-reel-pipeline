@@ -215,7 +215,7 @@ export class FoundationStack extends Stack {
 
     this.alarmTopic = new sns.Topic(this, 'AlarmTopic', {
       topicName: resourceName(settings, 'alarms'),
-      displayName: 'Motivational Reel Pipeline alarms',
+      displayName: 'Reel Autopilot alarms',
     });
   }
 }

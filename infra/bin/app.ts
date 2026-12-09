@@ -35,7 +35,7 @@ const observability = new ObservabilityStack(app, `${prefix}-Observability`, {
 });
 observability.addDependency(workflow);
 
-Tags.of(app).add('project', 'motivational-reel-pipeline');
+Tags.of(app).add('project', 'reel-autopilot');
 Tags.of(app).add('environment', settings.environment);
 Tags.of(app).add('managed-by', 'cdk');
 
